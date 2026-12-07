@@ -42,7 +42,3 @@ A Tkinter app that talks to the pacemaker over a serial link. It handles user ac
 </p>
 
 **Stack:** Python, Tkinter, PySerial, Matplotlib · MATLAB Simulink & Stateflow
-
-## Source code
-
-This was a team course project that the course runs again each year, so the source code isn't public. I'm happy to walk through the design in more detail on request.
